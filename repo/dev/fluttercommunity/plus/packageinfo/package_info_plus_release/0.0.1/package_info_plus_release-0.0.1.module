@@ -1,0 +1,67 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.fluttercommunity.plus.packageinfo",
+    "module": "package_info_plus_release",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "package_info_plus_release-0.0.1.aar",
+          "url": "package_info_plus_release-0.0.1.aar",
+          "size": 5759,
+          "sha512": "b6700df8335ea16b219554c40ea305be1a9cb7102b1cfaa6a1304f64e695492700a0475283202ec1c4db1fa72eed94682cd918ced52c5fe2c4006e2bfd833c9d",
+          "sha256": "8f5bb1ced163cbf2d1df69185edcd68b283716da4140b2114df4c8aee54a2a74",
+          "sha1": "94a1d7947576d4dbbc3bfadd3c897c82078162c8",
+          "md5": "c8085dce1dc9b26dae4cf271dab50cd7"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.7.22"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "package_info_plus_release-0.0.1.aar",
+          "url": "package_info_plus_release-0.0.1.aar",
+          "size": 5759,
+          "sha512": "b6700df8335ea16b219554c40ea305be1a9cb7102b1cfaa6a1304f64e695492700a0475283202ec1c4db1fa72eed94682cd918ced52c5fe2c4006e2bfd833c9d",
+          "sha256": "8f5bb1ced163cbf2d1df69185edcd68b283716da4140b2114df4c8aee54a2a74",
+          "sha1": "94a1d7947576d4dbbc3bfadd3c897c82078162c8",
+          "md5": "c8085dce1dc9b26dae4cf271dab50cd7"
+        }
+      ]
+    }
+  ]
+}

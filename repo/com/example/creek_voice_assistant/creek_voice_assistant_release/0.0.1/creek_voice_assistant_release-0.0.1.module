@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.example.creek_voice_assistant",
+    "module": "creek_voice_assistant_release",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "creek_voice_assistant_release-0.0.1.aar",
+          "url": "creek_voice_assistant_release-0.0.1.aar",
+          "size": 2634,
+          "sha512": "53f0771286ff677dcd893a31836ed0c734fd1ac8a82cbb9e082704f867de8fee1c04f1b7166c386a7b259bc31dfc24d3f19949976c8e6dd82b1c30b4f9d51e7d",
+          "sha256": "a3ee867292e75c51f2e5652fca8832dc2ce03248bd29d8c40cd69007aaf539a2",
+          "sha1": "cef4ef5f9579a1f2ec6eaff77dadce9cfc4bbfd8",
+          "md5": "13952c058524d4e0d92934ac1d46a7c9"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "creek_voice_assistant_release-0.0.1.aar",
+          "url": "creek_voice_assistant_release-0.0.1.aar",
+          "size": 2634,
+          "sha512": "53f0771286ff677dcd893a31836ed0c734fd1ac8a82cbb9e082704f867de8fee1c04f1b7166c386a7b259bc31dfc24d3f19949976c8e6dd82b1c30b4f9d51e7d",
+          "sha256": "a3ee867292e75c51f2e5652fca8832dc2ce03248bd29d8c40cd69007aaf539a2",
+          "sha1": "cef4ef5f9579a1f2ec6eaff77dadce9cfc4bbfd8",
+          "md5": "13952c058524d4e0d92934ac1d46a7c9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.baseflow.permissionhandler",
+    "module": "permission_handler_android_release",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "permission_handler_android_release-0.0.1.aar",
+          "url": "permission_handler_android_release-0.0.1.aar",
+          "size": 26558,
+          "sha512": "74d32119578bb1708ba4e4e30575c8dc8093840de2d62658598575642726875fe73ded590508ab1fc0afaa71c9590b0655fbe969ccb45fdc701a5ddad2c774e0",
+          "sha256": "f7e0e04d57d94556db7349ec676988491283d4460f293fcb2f7131ab7fc4cbac",
+          "sha1": "0a00f4a5d2bf8e69f8d95e5c4d66f5e16d61f276",
+          "md5": "e850a63d3823b55ee06edfe5e1adfaea"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "permission_handler_android_release-0.0.1.aar",
+          "url": "permission_handler_android_release-0.0.1.aar",
+          "size": 26558,
+          "sha512": "74d32119578bb1708ba4e4e30575c8dc8093840de2d62658598575642726875fe73ded590508ab1fc0afaa71c9590b0655fbe969ccb45fdc701a5ddad2c774e0",
+          "sha256": "f7e0e04d57d94556db7349ec676988491283d4460f293fcb2f7131ab7fc4cbac",
+          "sha1": "0a00f4a5d2bf8e69f8d95e5c4d66f5e16d61f276",
+          "md5": "e850a63d3823b55ee06edfe5e1adfaea"
+        }
+      ]
+    }
+  ]
+}

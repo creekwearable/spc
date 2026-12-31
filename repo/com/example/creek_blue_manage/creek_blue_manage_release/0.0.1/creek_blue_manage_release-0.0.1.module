@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.example.creek_blue_manage",
+    "module": "creek_blue_manage_release",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "creek_blue_manage_release-0.0.1.aar",
+          "url": "creek_blue_manage_release-0.0.1.aar",
+          "size": 20401,
+          "sha512": "bb58c099bbe69c6ae5c01c647afe0cd816c1315a787fc319f9a7057aef91f8de0525d7e2fcf0c0acaad9d561b6fdde871abe45a0c90af46f57c8c3d0955e2813",
+          "sha256": "881f8f6a527aff60baf64fb35fcfbe8a08d67deb7bacf3843ef9c12150455c6b",
+          "sha1": "caf6729a8412d1ffe4494ebe07497a36c12daee1",
+          "md5": "9e76306b5bd225f95214e408e306bd29"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "creek_blue_manage_release-0.0.1.aar",
+          "url": "creek_blue_manage_release-0.0.1.aar",
+          "size": 20401,
+          "sha512": "bb58c099bbe69c6ae5c01c647afe0cd816c1315a787fc319f9a7057aef91f8de0525d7e2fcf0c0acaad9d561b6fdde871abe45a0c90af46f57c8c3d0955e2813",
+          "sha256": "881f8f6a527aff60baf64fb35fcfbe8a08d67deb7bacf3843ef9c12150455c6b",
+          "sha1": "caf6729a8412d1ffe4494ebe07497a36c12daee1",
+          "md5": "9e76306b5bd225f95214e408e306bd29"
+        }
+      ]
+    }
+  ]
+}

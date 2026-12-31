@@ -1,0 +1,88 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "co.quis.flutter_contacts",
+    "module": "flutter_creek_contacts_release",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "flutter_creek_contacts_release-0.0.1.aar",
+          "url": "flutter_creek_contacts_release-0.0.1.aar",
+          "size": 127987,
+          "sha512": "8f965033ae10bdbe134d79003868ea84533bdb3e1fd2c0383e72ed4680e9ab50154ed07515a5e92e3d0882004a6afc23decfadd9a623425dd787e6208cdf773d",
+          "sha256": "4f900048a7b95f54baea23b83534b36f3ab16696169d8fae5e34b123e6648e0a",
+          "sha1": "c84efcd94ae063c41ca1cfd662ccf195119c7b1d",
+          "md5": "fa2168784aa181b9896aaf1ec9bdb141"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk7",
+          "version": {
+            "requires": "1.7.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.6.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.6.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_creek_contacts_release-0.0.1.aar",
+          "url": "flutter_creek_contacts_release-0.0.1.aar",
+          "size": 127987,
+          "sha512": "8f965033ae10bdbe134d79003868ea84533bdb3e1fd2c0383e72ed4680e9ab50154ed07515a5e92e3d0882004a6afc23decfadd9a623425dd787e6208cdf773d",
+          "sha256": "4f900048a7b95f54baea23b83534b36f3ab16696169d8fae5e34b123e6648e0a",
+          "sha1": "c84efcd94ae063c41ca1cfd662ccf195119c7b1d",
+          "md5": "fa2168784aa181b9896aaf1ec9bdb141"
+        }
+      ]
+    }
+  ]
+}

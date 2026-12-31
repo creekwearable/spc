@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.llfbandit.record",
+    "module": "record_android_release",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "record_android_release-0.0.1.aar",
+          "url": "record_android_release-0.0.1.aar",
+          "size": 118462,
+          "sha512": "dce052b96b801ab25a301a3eec1c6606588b51a9ff59dc5a7425f9ec53bd725b4a647169cfeafcc1620faed906f40078c23386931406e18c244a39abea5660e4",
+          "sha256": "ea966bdc3fec267282f0f4aede9f27b1865f416340647d38a16c2ea439ef4a1f",
+          "sha1": "db3d6a3830fc35188ce574dd59b7002d95f573ba",
+          "md5": "33ad31771e9ced5dcddba4032650072a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "record_android_release-0.0.1.aar",
+          "url": "record_android_release-0.0.1.aar",
+          "size": 118462,
+          "sha512": "dce052b96b801ab25a301a3eec1c6606588b51a9ff59dc5a7425f9ec53bd725b4a647169cfeafcc1620faed906f40078c23386931406e18c244a39abea5660e4",
+          "sha256": "ea966bdc3fec267282f0f4aede9f27b1865f416340647d38a16c2ea439ef4a1f",
+          "sha1": "db3d6a3830fc35188ce574dd59b7002d95f573ba",
+          "md5": "33ad31771e9ced5dcddba4032650072a"
+        }
+      ]
+    }
+  ]
+}

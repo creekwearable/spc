@@ -1,0 +1,67 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.creek.creek_gnss_algorithm",
+    "module": "creek_gnss_algorithm_release",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "creek_gnss_algorithm_release-0.0.1.aar",
+          "url": "creek_gnss_algorithm_release-0.0.1.aar",
+          "size": 32310,
+          "sha512": "db7944f0e42f71a94d3143fb3f83947d5ba9909ed66dc5f04958d0bab1ad918e205ceec3e8d8d0e7ff4f3f8afe7da97ac1fde5fa4f4b912af5cf434c3ff43e89",
+          "sha256": "a54b6c6faea4fe4ff229c1f053c1de8f93022a00b921c41181d9d1adaf7ef8eb",
+          "sha1": "c16fc0e5abca50056d39449da0f93bc9fcf1209b",
+          "md5": "23c09a37baf5651c1172852226ae2651"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.7.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "creek_gnss_algorithm_release-0.0.1.aar",
+          "url": "creek_gnss_algorithm_release-0.0.1.aar",
+          "size": 32310,
+          "sha512": "db7944f0e42f71a94d3143fb3f83947d5ba9909ed66dc5f04958d0bab1ad918e205ceec3e8d8d0e7ff4f3f8afe7da97ac1fde5fa4f4b912af5cf434c3ff43e89",
+          "sha256": "a54b6c6faea4fe4ff229c1f053c1de8f93022a00b921c41181d9d1adaf7ef8eb",
+          "sha1": "c16fc0e5abca50056d39449da0f93bc9fcf1209b",
+          "md5": "23c09a37baf5651c1172852226ae2651"
+        }
+      ]
+    }
+  ]
+}

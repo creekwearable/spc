@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.boskokg.flutter_creek_blue_plus",
+    "module": "flutter_creek_blue_plus_release",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "4.0.0-rc-2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_creek_blue_plus_release-0.0.1.aar",
+          "url": "flutter_creek_blue_plus_release-0.0.1.aar",
+          "size": 212632,
+          "sha512": "b0359cc43909f3235613e5fd396417a86af27212e48943831054dfab181a2ffe425c23f9e128d3fa4f84d346a40c61bc21ef376d36c708823fd24346b270d9fd",
+          "sha256": "1fd81d6c802ca969ea789f3421fe024cc65a7abd1890cab0c8212ce574904f84",
+          "sha1": "e9ac7f806cf28fcdc3c9b575330971b2f8f320c1",
+          "md5": "059d8cf9475a7aaf24e911c55d9c782e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.protobuf",
+          "module": "protobuf-javalite",
+          "version": {
+            "requires": "4.0.0-rc-2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "flutter_creek_blue_plus_release-0.0.1.aar",
+          "url": "flutter_creek_blue_plus_release-0.0.1.aar",
+          "size": 212632,
+          "sha512": "b0359cc43909f3235613e5fd396417a86af27212e48943831054dfab181a2ffe425c23f9e128d3fa4f84d346a40c61bc21ef376d36c708823fd24346b270d9fd",
+          "sha256": "1fd81d6c802ca969ea789f3421fe024cc65a7abd1890cab0c8212ce574904f84",
+          "sha1": "e9ac7f806cf28fcdc3c9b575330971b2f8f320c1",
+          "md5": "059d8cf9475a7aaf24e911c55d9c782e"
+        }
+      ]
+    }
+  ]
+}

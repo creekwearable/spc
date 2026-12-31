@@ -1,0 +1,58 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.example.creek_sleep_stage_algorithm",
+    "module": "creek_sleep_stage_algorithm_release",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "creek_sleep_stage_algorithm_release-0.0.1.aar",
+          "url": "creek_sleep_stage_algorithm_release-0.0.1.aar",
+          "size": 20502,
+          "sha512": "32994a497d8be6c5c8b3765cf5bad0f68dd8e5950cdc26de4fa9beb1a279d6a33098c1c4915499d636dcf7b1eda80cb7ed51278bc2ead08d36e705ca06f59ea6",
+          "sha256": "cbfa3d27b7141a19d8b86f18e672eb45451eb98b465904a0ee8b757695e8ffdc",
+          "sha1": "b669de855f2ce75205f6e120ae0844bebf503155",
+          "md5": "2c117de114d20164996a24cedee3900b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "creek_sleep_stage_algorithm_release-0.0.1.aar",
+          "url": "creek_sleep_stage_algorithm_release-0.0.1.aar",
+          "size": 20502,
+          "sha512": "32994a497d8be6c5c8b3765cf5bad0f68dd8e5950cdc26de4fa9beb1a279d6a33098c1c4915499d636dcf7b1eda80cb7ed51278bc2ead08d36e705ca06f59ea6",
+          "sha256": "cbfa3d27b7141a19d8b86f18e672eb45451eb98b465904a0ee8b757695e8ffdc",
+          "sha1": "b669de855f2ce75205f6e120ae0844bebf503155",
+          "md5": "2c117de114d20164996a24cedee3900b"
+        }
+      ]
+    }
+  ]
+}
